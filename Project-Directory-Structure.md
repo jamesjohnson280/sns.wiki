@@ -1,9 +1,9 @@
 ```sh
-/sns
-  /.sns
+/sns # root
+  /.sns # Private game files
     /characters
     /save-games
-  /sns
-  /adventures
+  /sns # The game launcher
+  /adventures # Adventure modules
 ```
  
